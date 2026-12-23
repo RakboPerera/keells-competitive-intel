@@ -2,76 +2,88 @@
   "Keells Super": {
     "ads": [
       {
-        "id": "1654029505600579",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Nov 20, 2026",
-        "platforms": [],
-        "text_preview": "Discover the Parenting Essentials Corner at Keells! 🛒✨",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1654029505600579",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524816"
-      },
-      {
-        "id": "1514327780543079",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 8, 2026",
-        "platforms": [],
-        "text_preview": "A world of favourites awaits you at Keells! 🌍🛍️✨",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1514327780543079",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524847"
-      },
-      {
-        "id": "997507749646556",
+        "id": "1867095604477252",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 3, 2026",
         "platforms": [],
         "text_preview": "Make every festive moment a little more delicious with Keells! 🎄✨",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=997507749646556",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1867095604477252",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524857"
+        "scraped_at": "2026-12-23T06:24:52.525874"
       },
       {
-        "id": "1845506473420051",
+        "id": "997507749646556",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Nov 20, 2026",
+        "platforms": [],
+        "text_preview": "Discover the Parenting Essentials Corner at Keells! 🛒✨",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=997507749646556",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.525903"
+      },
+      {
+        "id": "29507861705531557",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 3, 2026",
         "platforms": [],
         "text_preview": "2 ads use this creative and text",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1845506473420051",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524865"
-      },
-      {
-        "id": "29507861705531557",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 1, 2026",
-        "platforms": [],
-        "text_preview": "2 ads use this creative and text",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=29507861705531557",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524872"
+        "scraped_at": "2026-12-23T06:24:52.525916"
       },
       {
-        "id": "1152133627787239",
+        "id": "1654029505600579",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 10, 2026",
         "platforms": [],
         "text_preview": "4 ads use this creative and text",
         "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1654029505600579",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.525929"
+      },
+      {
+        "id": "1845506473420051",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 8, 2026",
+        "platforms": [],
+        "text_preview": "A world of favourites awaits you at Keells! 🌍🛍️✨",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1845506473420051",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.525948"
+      },
+      {
+        "id": "1153060270874677",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 1, 2026",
+        "platforms": [],
+        "text_preview": "2 ads use this creative and text",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1153060270874677",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.525958"
+      },
+      {
+        "id": "1152133627787239",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 7, 2026",
+        "platforms": [],
+        "text_preview": "3 ads use this creative and text",
+        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1152133627787239",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524882"
+        "scraped_at": "2026-12-23T06:24:52.525968"
       },
       {
         "id": "1210834911271565",
@@ -85,7 +97,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1210834911271565",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524892"
+        "scraped_at": "2026-12-23T06:24:52.525982"
       },
       {
         "id": "2299064350658110",
@@ -99,10 +111,10 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2299064350658110",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524901"
+        "scraped_at": "2026-12-23T06:24:52.525995"
       },
       {
-        "id": "1153060270874677",
+        "id": "1144477568326858",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 1, 2026",
@@ -111,21 +123,9 @@
         ],
         "text_preview": "Sweeten your Christmas celebrations with Keells! 🎄",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1153060270874677",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524911"
-      },
-      {
-        "id": "1144477568326858",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 7, 2026",
-        "platforms": [],
-        "text_preview": "3 ads use this creative and text",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1144477568326858",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524919"
+        "scraped_at": "2026-12-23T06:24:52.526008"
       },
       {
         "id": "1908754217127305",
@@ -137,7 +137,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1908754217127305",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524925"
+        "scraped_at": "2026-12-23T06:24:52.526016"
       },
       {
         "id": "4742946099318441",
@@ -149,7 +149,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4742946099318441",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524931"
+        "scraped_at": "2026-12-23T06:24:52.526024"
       },
       {
         "id": "1141717375519489",
@@ -161,55 +161,91 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1141717375519489",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524950"
+        "scraped_at": "2026-12-23T06:24:52.526048"
       },
       {
-        "id": "1493496279400468",
+        "id": "2941535022886817",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 9, 2026",
         "platforms": [],
         "text_preview": "Everyday Care for Growing Kids! Little adventures come with a whole lot of essentials!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1493496279400468",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2941535022886817",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524961"
-      },
-      {
-        "id": "1402432868423464",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "Pizza cravings? We’ve got just the thing! From delicious Seafood Pizza to Chicken Pepperoni and Tandoori Chicken, there’s a slice for every craving.",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1402432868423464",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524970"
+        "scraped_at": "2026-12-23T06:24:52.526062"
       },
       {
         "id": "2049328632429900",
         "brand": "Keells Super",
         "page_name": "Keells Super",
-        "start_date": "Dec 3, 2026",
+        "start_date": "Dec 10, 2026",
         "platforms": [],
-        "text_preview": "A new chapter is coming, and you know what that means. Time to rewatch everything that came before!",
+        "text_preview": "15 ads use this creative and text",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2049328632429900",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524977"
+        "scraped_at": "2026-12-23T06:24:52.526075"
       },
       {
-        "id": "1288351036835742",
+        "id": "3189997111194170",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 10, 2026",
         "platforms": [],
         "text_preview": "Your little ones need a lot! 👶💚",
         "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3189997111194170",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.526086"
+      },
+      {
+        "id": "1402432868423464",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 11, 2026",
+        "platforms": [],
+        "text_preview": "2 ads use this creative and text",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1402432868423464",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.526094"
+      },
+      {
+        "id": "1493496279400468",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 3, 2026",
+        "platforms": [],
+        "text_preview": "A new chapter is coming, and you know what that means. Time to rewatch everything that came before!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1493496279400468",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.526104"
+      },
+      {
+        "id": "1838100247455622",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "Pizza cravings? We’ve got just the thing! From delicious Seafood Pizza to Chicken Pepperoni and Tandoori Chicken, there’s a slice for every craving.",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1838100247455622",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.526114"
+      },
+      {
+        "id": "1288351036835742",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 16, 2026",
+        "platforms": [],
+        "text_preview": "Celebrate the season with freshness in every bite! 🥗🍎",
+        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1288351036835742",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524986"
+        "scraped_at": "2026-12-23T06:24:52.526123"
       },
       {
         "id": "1445033321128018",
@@ -221,166 +257,129 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1445033321128018",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524992"
+        "scraped_at": "2026-12-23T06:24:52.526132"
       },
       {
-        "id": "3189997111194170",
+        "id": "2797192227404885",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 2, 2026",
         "platforms": [],
         "text_preview": "2 ads use this creative and text",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=3189997111194170",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.524997"
-      },
-      {
-        "id": "2797192227404885",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 11, 2026",
-        "platforms": [],
-        "text_preview": "2 ads use this creative and text",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2797192227404885",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525002"
+        "scraped_at": "2026-12-23T06:24:52.526139"
       },
       {
-        "id": "2941535022886817",
+        "id": "2406874936731807",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 8, 2026",
         "platforms": [],
         "text_preview": "3 ads use this creative and text",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2941535022886817",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2406874936731807",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525010"
+        "scraped_at": "2026-12-23T06:24:52.526149"
       },
       {
         "id": "2018988429891100",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "15 ads use this creative and text",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2018988429891100",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525018"
-      },
-      {
-        "id": "2406874936731807",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 9, 2026",
-        "platforms": [],
-        "text_preview": "3 ads use this creative and text",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2406874936731807",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525025"
-      },
-      {
-        "id": "1349838740549164",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 11, 2026",
         "platforms": [],
         "text_preview": "Craving great meals at even better prices? 👀🔥",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1349838740549164",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2018988429891100",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525032"
+        "scraped_at": "2026-12-23T06:24:52.526158"
       },
       {
-        "id": "1717713663224522",
+        "id": "1349838740549164",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 9, 2026",
+        "platforms": [],
+        "text_preview": "3 ads use this creative and text",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1349838740549164",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:24:52.526168"
+      },
+      {
+        "id": "1481507680748695",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 11, 2026",
         "platforms": [],
         "text_preview": "2 ads use this creative and text",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1717713663224522",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1481507680748695",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525038"
+        "scraped_at": "2026-12-23T06:24:52.526176"
       },
       {
-        "id": "1463574362590190",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 8, 2026",
-        "platforms": [],
-        "text_preview": "3 ads use this creative and text",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1463574362590190",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525044"
-      },
-      {
-        "id": "1838100247455622",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Nov 30, 2026",
-        "platforms": [],
-        "text_preview": "This ad has multiple versions",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1838100247455622",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:56:19.525051"
-      },
-      {
-        "id": "1146787177963922",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 8, 2026",
-        "platforms": [],
-        "text_preview": "",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1146787177963922",
-        "scraped_at": "2026-12-22T06:56:19.620511"
-      },
-      {
-        "id": "2371983323617212",
-        "brand": "Keells Super",
-        "page_name": "Keells Super",
-        "start_date": "Dec 2, 2026",
-        "platforms": [],
-        "text_preview": "",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2371983323617212",
-        "scraped_at": "2026-12-22T06:56:19.620521"
-      },
-      {
-        "id": "1867095604477252",
+        "id": "1686976466427555",
         "brand": "Keells Super",
         "page_name": "Keells Super",
         "start_date": "Dec 3, 2026",
         "platforms": [],
         "text_preview": "",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1867095604477252",
-        "scraped_at": "2026-12-22T06:56:19.620525"
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1686976466427555",
+        "scraped_at": "2026-12-23T06:24:52.660668"
       },
       {
-        "id": "ad_504690",
+        "id": "2371983323617212",
         "brand": "Keells Super",
         "page_name": "Keells Super",
-        "start_date": "Dec 16, 2026",
+        "start_date": "Dec 10, 2026",
         "platforms": [],
-        "text_preview": "Celebrate the season with freshness in every bite! 🥗🍎",
+        "text_preview": "",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2371983323617212",
+        "scraped_at": "2026-12-23T06:24:52.660697"
+      },
+      {
+        "id": "1514327780543079",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1514327780543079",
+        "scraped_at": "2026-12-23T06:24:52.660702"
+      },
+      {
+        "id": "1250515537539328",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 2, 2026",
+        "platforms": [],
+        "text_preview": "",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1250515537539328",
+        "scraped_at": "2026-12-23T06:24:52.660704"
+      },
+      {
+        "id": "ad_992985",
+        "brand": "Keells Super",
+        "page_name": "Keells Super",
+        "start_date": "Dec 15, 2026",
+        "platforms": [],
+        "text_preview": "Stay Fresh. Find Your Scent! ✨",
         "status": "active",
         "ad_snapshot_url": null,
         "has_real_id": false,
-        "scraped_at": "2026-12-22T06:56:19.525062"
+        "scraped_at": "2026-12-23T06:24:52.526191"
       }
     ],
     "count": 31,
     "page_id": "108836225822670",
     "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=LK&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=108836225822670",
-    "collected_at": "2026-12-22T06:56:19.664474"
+    "collected_at": "2026-12-23T06:24:52.707886"
   },
   "Cargills Food City": {
     "ads": [
@@ -394,7 +393,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1614549237097049",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635646"
+        "scraped_at": "2026-12-23T06:26:01.856509"
       },
       {
         "id": "2995670707487001",
@@ -406,7 +405,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2995670707487001",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635669"
+        "scraped_at": "2026-12-23T06:26:01.856556"
       },
       {
         "id": "2469025930570506",
@@ -418,31 +417,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2469025930570506",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635680"
-      },
-      {
-        "id": "1186294083740420",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 2, 2026",
-        "platforms": [],
-        "text_preview": "WIN FREE SHOPPING WORTH RS. 40 MILLION! 🎄",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1186294083740420",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635690"
-      },
-      {
-        "id": "4610335895880624",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4610335895880624",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635699"
+        "scraped_at": "2026-12-23T06:26:01.856570"
       },
       {
         "id": "1066114046515888",
@@ -450,11 +425,11 @@
         "page_name": "Cargills Food City",
         "start_date": "Dec 2, 2026",
         "platforms": [],
-        "text_preview": "🎄 ரூ. 40 மில்லியன் பெறுமதியான Free Shoping வெல்லுங்கள்!",
+        "text_preview": "WIN FREE SHOPPING WORTH RS. 40 MILLION! 🎄",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1066114046515888",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635707"
+        "scraped_at": "2026-12-23T06:26:01.856582"
       },
       {
         "id": "2261957124352324",
@@ -466,7 +441,79 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2261957124352324",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635714"
+        "scraped_at": "2026-12-23T06:26:01.856593"
+      },
+      {
+        "id": "865941476613898",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=865941476613898",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856603"
+      },
+      {
+        "id": "1186294083740420",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1186294083740420",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856611"
+      },
+      {
+        "id": "4610335895880624",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "The art of gifting, made special this Christmas!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4610335895880624",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856620"
+      },
+      {
+        "id": "987136180944058",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 2, 2026",
+        "platforms": [],
+        "text_preview": "🎄 ரூ. 40 மில்லியன் பெறுமதியான Free Shoping வெல்லுங்கள்!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=987136180944058",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856632"
+      },
+      {
+        "id": "4791097364468565",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4791097364468565",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856641"
+      },
+      {
+        "id": "1699012958535844",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1699012958535844",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856648"
       },
       {
         "id": "1937769673871684",
@@ -474,23 +521,35 @@
         "page_name": "Cargills Food City",
         "start_date": "Dec 18, 2026",
         "platforms": [],
-        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
+        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1937769673871684",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635720"
+        "scraped_at": "2026-12-23T06:26:01.856656"
       },
       {
-        "id": "1861531265041376",
+        "id": "1203819839277864",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 8, 2026",
         "platforms": [],
         "text_preview": "Make your Christmas a grand celebration with our gift hampers, a rich tradition that is made for gifting.",
         "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1203819839277864",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856666"
+      },
+      {
+        "id": "1861531265041376",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
+        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1861531265041376",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635748"
+        "scraped_at": "2026-12-23T06:26:01.856673"
       },
       {
         "id": "29542631068720032",
@@ -502,115 +561,43 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=29542631068720032",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635755"
+        "scraped_at": "2026-12-23T06:26:01.856681"
       },
       {
-        "id": "1188015527044773",
+        "id": "2166562144223527",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 11, 2026",
         "platforms": [],
         "text_preview": "Even Santa is ready to win big this Christmas at Cargills Food City! 🎅🛒",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1188015527044773",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2166562144223527",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635764"
+        "scraped_at": "2026-12-23T06:26:01.856691"
       },
       {
-        "id": "4791097364468565",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4791097364468565",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635772"
-      },
-      {
-        "id": "865941476613898",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 18, 2026",
-        "platforms": [],
-        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=865941476613898",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635778"
-      },
-      {
-        "id": "1203819839277864",
+        "id": "4139545416346688",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 18, 2026",
         "platforms": [],
         "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1203819839277864",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4139545416346688",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635783"
+        "scraped_at": "2026-12-23T06:26:01.856700"
       },
       {
-        "id": "987136180944058",
+        "id": "1188015527044773",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 18, 2026",
         "platforms": [],
-        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
+        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=987136180944058",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1188015527044773",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635788"
-      },
-      {
-        "id": "1162604099830578",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 18, 2026",
-        "platforms": [],
-        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1162604099830578",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635793"
-      },
-      {
-        "id": "1699012958535844",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1699012958535844",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635799"
-      },
-      {
-        "id": "1181647331075740",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 18, 2026",
-        "platforms": [],
-        "text_preview": "Enjoy mega discounts exclusively for c:rewards members!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1181647331075740",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635804"
-      },
-      {
-        "id": "1469253802057952",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1469253802057952",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635809"
+        "scraped_at": "2026-12-23T06:26:01.856707"
       },
       {
         "id": "1992180275498244",
@@ -622,67 +609,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1992180275498244",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635814"
-      },
-      {
-        "id": "1194788036424887",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 18, 2026",
-        "platforms": [],
-        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1194788036424887",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635819"
-      },
-      {
-        "id": "4139545416346688",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 8, 2026",
-        "platforms": [],
-        "text_preview": "This year, make the season even more memorable and meaningful with Cargills Food City’s beautifully curated Christmas hampers!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4139545416346688",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635827"
-      },
-      {
-        "id": "1859425775208374",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 18, 2026",
-        "platforms": [],
-        "text_preview": "c: rewards සාමාජිකයින් සඳහා පමණක් හිමිවන මේ සුවිශේෂි මෙගා වට්ටම් අත් විඳින්න ලඟම ඇති කාගිල්ස් ෆුඩ්සිටියට එන්න!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1859425775208374",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635833"
-      },
-      {
-        "id": "1077893751981719",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1077893751981719",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635838"
-      },
-      {
-        "id": "2166562144223527",
-        "brand": "Cargills Food City",
-        "page_name": "Cargills Food City",
-        "start_date": "Dec 10, 2026",
-        "platforms": [],
-        "text_preview": "The art of gifting, made special this Christmas!",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2166562144223527",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635843"
+        "scraped_at": "2026-12-23T06:26:01.856715"
       },
       {
         "id": "1712138213835080",
@@ -694,19 +621,31 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1712138213835080",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635848"
+        "scraped_at": "2026-12-23T06:26:01.856723"
       },
       {
-        "id": "30554471660807684",
+        "id": "1181647331075740",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 10, 2026",
         "platforms": [],
         "text_preview": "The art of gifting, made special this Christmas!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=30554471660807684",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1181647331075740",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635853"
+        "scraped_at": "2026-12-23T06:26:01.856730"
+      },
+      {
+        "id": "1162604099830578",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "The art of gifting, made special this Christmas!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1162604099830578",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856738"
       },
       {
         "id": "4596279433954150",
@@ -718,19 +657,79 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4596279433954150",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635858"
+        "scraped_at": "2026-12-23T06:26:01.856750"
       },
       {
-        "id": "1209278328438495",
+        "id": "1586041586882485",
         "brand": "Cargills Food City",
         "page_name": "Cargills Food City",
         "start_date": "Dec 18, 2026",
         "platforms": [],
         "text_preview": "This year, make the season even more memorable and meaningful with Cargills Food City’s beautifully curated Christmas hampers!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1209278328438495",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1586041586882485",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:57:43.635865"
+        "scraped_at": "2026-12-23T06:26:01.856760"
+      },
+      {
+        "id": "1469253802057952",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "c: rewards அங்கத்தவர்களுக்கு பிரத்தியேகமான  மெகா கழிவுகளை அனுபவிக்க, அருகிலுள்ள Cargills Food City-க்கு இன்றே வாருங்கள்!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1469253802057952",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856769"
+      },
+      {
+        "id": "1194788036424887",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "The art of gifting, made special this Christmas!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1194788036424887",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856777"
+      },
+      {
+        "id": "1859425775208374",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 8, 2026",
+        "platforms": [],
+        "text_preview": "This year, make the season even more memorable and meaningful with Cargills Food City’s beautifully curated Christmas hampers!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1859425775208374",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856786"
+      },
+      {
+        "id": "1186254970524542",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 10, 2026",
+        "platforms": [],
+        "text_preview": "The art of gifting, made special this Christmas!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1186254970524542",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856793"
+      },
+      {
+        "id": "1077893751981719",
+        "brand": "Cargills Food City",
+        "page_name": "Cargills Food City",
+        "start_date": "Dec 18, 2026",
+        "platforms": [],
+        "text_preview": "c: rewards அங்கத்தவர்களுக்கு பிரத்தியேகமான  மெகா கழிவுகளை அனுபவிக்க, அருகிலுள்ள Cargills Food City-க்கு இன்றே வாருங்கள்!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1077893751981719",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:01.856801"
       },
       {
         "id": "4111678965804079",
@@ -741,13 +740,13 @@
         "text_preview": "",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4111678965804079",
-        "scraped_at": "2026-12-22T06:57:43.730318"
+        "scraped_at": "2026-12-23T06:26:01.989258"
       }
     ],
     "count": 30,
     "page_id": "155866468723",
     "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=LK&is_targeted_country=false&media_type=all&search_type=page&sort_data[mode]=total_impressions&sort_data[direction]=desc&view_all_page_id=155866468723",
-    "collected_at": "2026-12-22T06:57:43.780871"
+    "collected_at": "2026-12-23T06:26:02.036574"
   },
   "Softlogic Glomark": {
     "ads": [
@@ -761,7 +760,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1156681080555245",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430080"
+        "scraped_at": "2026-12-23T06:26:46.811362"
       },
       {
         "id": "1485175180346422",
@@ -773,7 +772,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1485175180346422",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430100"
+        "scraped_at": "2026-12-23T06:26:46.811386"
       },
       {
         "id": "1628593312635960",
@@ -785,55 +784,79 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1628593312635960",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430107"
+        "scraped_at": "2026-12-23T06:26:46.811395"
       },
       {
-        "id": "945628355273250",
+        "id": "1683033330144848",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 1, 2026",
         "platforms": [],
         "text_preview": "December is here, and Softlogic GLOMARK has exciting credit and debit card offers just for you!",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=945628355273250",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430115"
-      },
-      {
-        "id": "1683033330144848",
-        "brand": "Softlogic Glomark",
-        "page_name": "Softlogic Glomark",
-        "start_date": "Dec 21, 2026 · Total active time 17 hrs",
-        "platforms": [],
-        "text_preview": "GLOMARK POWER HOURS is here!",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1683033330144848",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430125"
+        "scraped_at": "2026-12-23T06:26:46.811406"
       },
       {
-        "id": "1165644639495074",
+        "id": "1487278530046640",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 3, 2026",
         "platforms": [],
         "text_preview": "2 ads use this creative and text",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1165644639495074",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1487278530046640",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430131"
+        "scraped_at": "2026-12-23T06:26:46.811414"
       },
       {
-        "id": "1130106889837232",
+        "id": "1165644639495074",
+        "brand": "Softlogic Glomark",
+        "page_name": "Softlogic Glomark",
+        "start_date": "Dec 22, 2026 · Total active time 20 hrs",
+        "platforms": [],
+        "text_preview": "ගෙට Better online offers at glomark.lk!",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1165644639495074",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:46.811433"
+      },
+      {
+        "id": "1158467246943523",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 10, 2026",
         "platforms": [],
         "text_preview": "ගෙට Better Life with 25% DISCOUNT from People’s Bank Credit Cards and 10% DISCOUNT from People's Bank Debit Cards on your Supermarket Bill, every Friday until 31st December 2026. Shop at any GLOMARK outlet or online.",
         "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1158467246943523",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:46.811446"
+      },
+      {
+        "id": "2115426429111152",
+        "brand": "Softlogic Glomark",
+        "page_name": "Softlogic Glomark",
+        "start_date": "Dec 1, 2026",
+        "platforms": [],
+        "text_preview": "Take home a better life with 30% DISCOUNT on Fresh Vegetables, Fruits, Fish & Meat with People’s Bank Credit Cards, until 31st December 2026. Shop at any GLOMARK outlet or online.",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2115426429111152",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:46.811458"
+      },
+      {
+        "id": "1130106889837232",
+        "brand": "Softlogic Glomark",
+        "page_name": "Softlogic Glomark",
+        "start_date": "Dec 12, 2026",
+        "platforms": [],
+        "text_preview": "Take home a better life with 25% OFF on BOC Credit Cards and 15% OFF on BOC Debit Cards on 13th & 27th December 2026. Discount is valid on the Supermarket Bill for purchases made at any GLOMARK outlet or online via www.glomark.lk.",
+        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1130106889837232",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430141"
+        "scraped_at": "2026-12-23T06:26:46.811469"
       },
       {
         "id": "2182411879333365",
@@ -845,55 +868,31 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2182411879333365",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430150"
+        "scraped_at": "2026-12-23T06:26:46.811480"
       },
       {
-        "id": "1158467246943523",
+        "id": "1175990531488412",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 8, 2026",
         "platforms": [],
         "text_preview": "Take Home Better with 25% DISCOUNT on your Total Bill with Nations Trust Bank Private Banking Mastercard Credit Cards every Wednesday, online ONLY.",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1158467246943523",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430158"
-      },
-      {
-        "id": "1175990531488412",
-        "brand": "Softlogic Glomark",
-        "page_name": "Softlogic Glomark",
-        "start_date": "Dec 1, 2026",
-        "platforms": [],
-        "text_preview": "Take home a better life with 30% DISCOUNT on Fresh Vegetables, Fruits, Fish & Meat with People’s Bank Credit Cards, until 31st December 2026. Shop at any GLOMARK outlet or online.",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1175990531488412",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430166"
+        "scraped_at": "2026-12-23T06:26:46.811489"
       },
       {
-        "id": "2115426429111152",
+        "id": "2164949800793043",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 8, 2026",
         "platforms": [],
         "text_preview": "Take home a better life with 15% DISCOUNT on TOTAL BILL with Amana Bank Debit Cards until 31st December 2026 at GLOMARK and online.",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2115426429111152",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430174"
-      },
-      {
-        "id": "2164949800793043",
-        "brand": "Softlogic Glomark",
-        "page_name": "Softlogic Glomark",
-        "start_date": "Dec 12, 2026",
-        "platforms": [],
-        "text_preview": "Take home a better life with 25% OFF on BOC Credit Cards and 15% OFF on BOC Debit Cards on 13th & 27th December 2026. Discount is valid on the Supermarket Bill for purchases made at any GLOMARK outlet or online via www.glomark.lk.",
-        "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2164949800793043",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430187"
+        "scraped_at": "2026-12-23T06:26:46.811499"
       },
       {
         "id": "2619833965162153",
@@ -905,7 +904,7 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2619833965162153",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430195"
+        "scraped_at": "2026-12-23T06:26:46.811511"
       },
       {
         "id": "2288478985029617",
@@ -917,30 +916,31 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2288478985029617",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430203"
+        "scraped_at": "2026-12-23T06:26:46.811521"
       },
       {
-        "id": "1916824269667661",
+        "id": "2185502718724635",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
         "start_date": "Dec 9, 2026",
         "platforms": [],
         "text_preview": "Take Home Better with 25% DISCOUNT for your FRESH BILL with Pan Asia Bank Credit Cards on every Thursday, till 31st December 2026 at all GLOMARK outlets and online.",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1916824269667661",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2185502718724635",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:58:28.430211"
+        "scraped_at": "2026-12-23T06:26:46.811557"
       },
       {
-        "id": "1165722549246694",
+        "id": "1517146158153260",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
-        "start_date": "Dec 12, 2026",
+        "start_date": "Dec 22, 2026 · Total active time 2 hrs",
         "platforms": [],
-        "text_preview": "",
+        "text_preview": "Save 20% on Your Total Bill – Up to Rs. 4,000 OFF! This 23rd & 24th, only at glomark.lk.",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1165722549246694",
-        "scraped_at": "2026-12-22T06:58:28.508806"
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1517146158153260",
+        "has_real_id": true,
+        "scraped_at": "2026-12-23T06:26:46.811568"
       },
       {
         "id": "1499221155651681",
@@ -951,25 +951,36 @@
         "text_preview": "",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1499221155651681",
-        "scraped_at": "2026-12-22T06:58:28.508833"
+        "scraped_at": "2026-12-23T06:26:46.896039"
       },
       {
-        "id": "ad_614492",
+        "id": "1165722549246694",
         "brand": "Softlogic Glomark",
         "page_name": "Softlogic Glomark",
-        "start_date": "Dec 21, 2026 · Total active time 2 hrs",
+        "start_date": "Dec 8, 2026",
         "platforms": [],
-        "text_preview": "Save 20% on Your Total Bill – Up to Rs. 4,000 OFF! This Tuesday, only at glomark.lk.",
+        "text_preview": "",
+        "status": "active",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1165722549246694",
+        "scraped_at": "2026-12-23T06:26:46.896065"
+      },
+      {
+        "id": "ad_97701",
+        "brand": "Softlogic Glomark",
+        "page_name": "Softlogic Glomark",
+        "start_date": "Dec 21, 2026",
+        "platforms": [],
+        "text_preview": "ගෙට Better Life with 25% OFF from Seylan Bank Credit & Debit Cards on 19th & 24th December 2026. Discount is valid on the Supermarket Bill for purchases made at any GLOMARK outlet or online.",
         "status": "active",
         "ad_snapshot_url": null,
         "has_real_id": false,
-        "scraped_at": "2026-12-22T06:58:28.430222"
+        "scraped_at": "2026-12-23T06:26:46.811582"
       }
     ],
-    "count": 18,
+    "count": 19,
     "page_id": "354233975342508",
     "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=LK&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=354233975342508",
-    "collected_at": "2026-12-22T06:58:28.546601"
+    "collected_at": "2026-12-23T06:26:46.937567"
   },
   "SPAR Sri Lanka": {
     "ads": [
@@ -985,70 +996,47 @@
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1715782260196627",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:59:13.165463"
+        "scraped_at": "2026-12-23T06:27:31.632475"
       },
       {
-        "id": "2259845878075551",
+        "id": "4829567153942201",
         "brand": "SPAR Sri Lanka",
         "page_name": "SPAR Sri Lanka",
         "start_date": "Dec 14, 2026",
         "platforms": [],
         "text_preview": "ආදරණීයන්ට මොහොතක් ආදරය කරන්න.",
         "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2259845878075551",
+        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=4829567153942201",
         "has_real_id": true,
-        "scraped_at": "2026-12-22T06:59:13.165483"
-      },
-      {
-        "id": "2233906957192851",
-        "brand": "SPAR Sri Lanka",
-        "page_name": "SPAR Sri Lanka",
-        "start_date": "Dec 20, 2026",
-        "platforms": [],
-        "text_preview": "2 ads use this creative and text",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=2233906957192851",
-        "has_real_id": true,
-        "scraped_at": "2026-12-22T06:59:13.165498"
+        "scraped_at": "2026-12-23T06:27:31.632497"
       },
       {
         "id": "1155054270468846",
         "brand": "SPAR Sri Lanka",
         "page_name": "SPAR Sri Lanka",
-        "start_date": "Dec 14, 2026",
+        "start_date": "Dec 18, 2026",
         "platforms": [],
         "text_preview": "",
         "status": "active",
         "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1155054270468846",
-        "scraped_at": "2026-12-22T06:59:13.218898"
+        "scraped_at": "2026-12-23T06:27:31.702495"
       },
       {
-        "id": "1832114321176951",
+        "id": "ad_265164",
         "brand": "SPAR Sri Lanka",
         "page_name": "SPAR Sri Lanka",
-        "start_date": null,
+        "start_date": "Dec 18, 2026",
         "platforms": [],
-        "text_preview": "",
-        "status": "active",
-        "ad_snapshot_url": "https://www.facebook.com/ads/library/?id=1832114321176951",
-        "scraped_at": "2026-12-22T06:59:13.218917"
-      },
-      {
-        "id": "ad_198793",
-        "brand": "SPAR Sri Lanka",
-        "page_name": "SPAR Sri Lanka",
-        "start_date": "Dec 20, 2026",
-        "platforms": [],
-        "text_preview": "🎄✨ කුරුණෑගලටත් නත්තල් සිරිය අරගෙන SPAR Christmas Market එනවා! 🎅",
+        "text_preview": "📚 Get Ready for School with SPAR! ✏️✨",
         "status": "active",
         "ad_snapshot_url": null,
         "has_real_id": false,
-        "scraped_at": "2026-12-22T06:59:13.165511"
+        "scraped_at": "2026-12-23T06:27:31.632516"
       }
     ],
-    "count": 6,
+    "count": 4,
     "page_id": "290159608091322",
     "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=LK&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=290159608091322",
-    "collected_at": "2026-12-22T06:59:13.284939"
+    "collected_at": "2026-12-23T06:27:31.742346"
   }
 }
